@@ -39,5 +39,7 @@
 - IP: MiniTec-Bauteilgeometrie nur Showcase-tauglich halten, Engine brand-neutral.
 
 ## Infrastruktur-Quickref
-- Ports: **TBD** (zu reservieren) · Daten: TraceParts/3Dfindit → glTF, nicht im Repo · Branch: `main` (init).
+- **Repo:** lokal `08_labs/baukasten-konfigurator` · Remote (privat): `github.com/sts-change/baukasten-konfigurator` · Branch `main`.
+- **Naya-Austausch:** über GitHub (privates Repo, DEC Steffen 2026-06-26). Naya clont von dort. *(Bewusste Abwägung: MiniTec-Showcase-Inhalt auf externer Cloud, Steffen noch MiniTec-Mitarbeiter.)*
+- Ports: **TBD** (zu reservieren) · Daten: TraceParts/3Dfindit → glTF, nicht im Repo.
 - Roh-Quellen: `~/Documents/NextCloudStS-Change/Naya/MiniTec-iCAD-Seminare/`
