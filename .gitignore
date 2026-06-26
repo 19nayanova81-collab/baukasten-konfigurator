@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.local
+*.key
+credentials.json
+token.json
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# 3D-Assets (generiert via Pipeline, nicht committen)
+*.glb
+*.gltf
+*.step
+*.stp
+*.iges
+assets/generated/
+
+# Temp
+.tmp/
+.DS_Store
+*.log
