@@ -6,7 +6,8 @@
 ---
 
 ## Aktuelle Phase
-**Modul 1 (Rollcontainer) — Spec geschrieben, zur Freigabe durch Steffen.** Noch **kein** Code. Nächster Gate: Freigabe → `writing-plans` → Implementierungsplan.
+**Modul 1 (Rollcontainer) — Phase-1-Plan geschrieben (Walking Skeleton).** Noch **kein** Code. Nächster Gate: Steffen liefert STEP + Stammdaten (2 Teile) → Ausführung (subagent-driven oder inline).
+Plan: `docs/superpowers/plans/2026-06-26-modul1-rollcontainer-phase1.md` (10 Tasks, Engine voll TDD).
 
 ## Abgeschlossen
 - **Recherche (3 Web-Agenten):** Markt/Wettbewerb, technische Machbarkeit, MiniTec-Ist-Stand → verdichtet in `docs/research/RESEARCH.md`.
