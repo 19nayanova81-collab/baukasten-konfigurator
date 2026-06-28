@@ -1,0 +1,198 @@
+{
+  "$schema": "catalog-v1",
+  "version": "1.0.0",
+  "description": "MiniTec Rollcontainer-Katalog — 4 Grundmodule + Einzelteile",
+  "source": "CADClick STEP export + geometry analysis (2026-06-28)",
+
+  "units": {
+    "length": "mm",
+    "weight": "g"
+  },
+
+  "baseModules": [
+    {
+      "id": "rc-lr2-low",
+      "name": "Rollcontainer LR2 — Niedrig (520mm)",
+      "description": "Rahmengestell mit 2 Längsträgern, 2 Seitenträgern und 2 Vertikalpfosten 520mm. Basis für niedrigen Rollcontainer.",
+      "artikelnr": "22.1067/2",
+      "variant": "V13",
+      "mesh": "22_1067_2_13.glb",
+      "dimensions_mm": { "x": 1105, "y": 800, "z": 523 },
+      "weight_g": null,
+      "fangpunkte": [
+        { "id": "fp-top-front-left",  "position": [0, -400, 523],   "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-front-right", "position": [1105, -400, 523], "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-rear-left",   "position": [0, 400, 523],    "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-rear-right",  "position": [1105, 400, 523],  "axis": "z", "kind": "module-mount" }
+      ],
+      "bom": [
+        { "artikelnr": "22.1067/2", "benennung": "Profil 45x45, Länge 1060mm", "menge": 2, "laenge_mm": 1060, "gewicht_g": null },
+        { "artikelnr": "22.1067/2", "benennung": "Profil 45x45, Länge 710mm", "menge": 2, "laenge_mm": 710, "gewicht_g": null },
+        { "artikelnr": "22.1067/2", "benennung": "Profil 45x45, Länge 520mm", "menge": 2, "laenge_mm": 520, "gewicht_g": null },
+        { "artikelnr": "verbinder-45x45", "benennung": "Eckverbinderplatte 45x45", "menge": 2, "gewicht_g": null, "laenge_mm": null },
+        { "artikelnr": "gleitmutter-m8", "benennung": "Gleitmutter M8", "menge": 2, "gewicht_g": null, "laenge_mm": null }
+      ]
+    },
+    {
+      "id": "rc-lr2-mid",
+      "name": "Rollcontainer LR2 — Mittel (747mm)",
+      "description": "Rahmengestell mit 2 Längsträgern, 2 Seitenträgern und 2 Vertikalpfosten 747mm. Standard-Rollcontainer-Höhe.",
+      "artikelnr": "22.1067/2",
+      "variant": "V14",
+      "mesh": "22_1067_2_14.glb",
+      "dimensions_mm": { "x": 1105, "y": 800, "z": 750 },
+      "weight_g": null,
+      "fangpunkte": [
+        { "id": "fp-top-front-left",  "position": [0, -400, 750],    "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-front-right", "position": [1105, -400, 750],  "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-rear-left",   "position": [0, 400, 750],     "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-rear-right",  "position": [1105, 400, 750],   "axis": "z", "kind": "module-mount" }
+      ],
+      "bom": [
+        { "artikelnr": "22.1067/2", "benennung": "Profil 45x45, Länge 1060mm", "menge": 2, "laenge_mm": 1060, "gewicht_g": null },
+        { "artikelnr": "22.1067/2", "benennung": "Profil 45x45, Länge 710mm", "menge": 2, "laenge_mm": 710, "gewicht_g": null },
+        { "artikelnr": "22.1067/2", "benennung": "Profil 45x45, Länge 747mm", "menge": 2, "laenge_mm": 747, "gewicht_g": null },
+        { "artikelnr": "verbinder-45x45", "benennung": "Eckverbinderplatte 45x45", "menge": 2, "gewicht_g": null, "laenge_mm": null },
+        { "artikelnr": "gleitmutter-m8", "benennung": "Gleitmutter M8", "menge": 2, "gewicht_g": null, "laenge_mm": null }
+      ]
+    },
+    {
+      "id": "rc-lr2-full-v2",
+      "name": "Rollcontainer LR2 — Komplett V2",
+      "description": "Kompletter Rollcontainer Baugruppe (87 Teile). Kastenaufbau mit 4 Vertikalpfosten, Bodenrahmen und Verbindern.",
+      "artikelnr": "29.08150/2",
+      "variant": "V2",
+      "mesh": "29_0815_0_2.glb",
+      "dimensions_mm": { "x": 1243, "y": 800, "z": 1032 },
+      "weight_g": null,
+      "fangpunkte": [
+        { "id": "fp-top-front-left",  "position": [0, -400, 1032],   "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-front-right", "position": [1243, -400, 1032], "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-rear-left",   "position": [0, 400, 1032],    "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-rear-right",  "position": [1243, 400, 1032],  "axis": "z", "kind": "module-mount" },
+        { "id": "fp-bottom-front",    "position": [621, -400, 0],    "axis": "z", "kind": "module-mount" },
+        { "id": "fp-bottom-rear",     "position": [621, 400, 0],     "axis": "z", "kind": "module-mount" }
+      ],
+      "bom": [
+        { "artikelnr": "29.08150/2", "benennung": "Rollcontainer-Baugruppe V2 (komplett)", "menge": 1, "laenge_mm": null, "gewicht_g": null }
+      ]
+    },
+    {
+      "id": "rc-lr2-full-v3",
+      "name": "Rollcontainer LR2 — Komplett V3",
+      "description": "Kompletter Rollcontainer Baugruppe (75 Teile). Leichtere Variante, weniger Anbauteile als V2.",
+      "artikelnr": "29.08150/3",
+      "variant": "V3",
+      "mesh": "29_0815_0_3.glb",
+      "dimensions_mm": { "x": 1265, "y": 801, "z": 1032 },
+      "weight_g": null,
+      "fangpunkte": [
+        { "id": "fp-top-front-left",  "position": [0, -400, 1032],   "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-front-right", "position": [1265, -400, 1032], "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-rear-left",   "position": [0, 400, 1032],    "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-rear-right",  "position": [1265, 400, 1032],  "axis": "z", "kind": "module-mount" },
+        { "id": "fp-bottom-front",    "position": [632, -400, 0],    "axis": "z", "kind": "module-mount" },
+        { "id": "fp-bottom-rear",     "position": [632, 400, 0],     "axis": "z", "kind": "module-mount" }
+      ],
+      "bom": [
+        { "artikelnr": "29.08150/3", "benennung": "Rollcontainer-Baugruppe V3 (komplett)", "menge": 1, "laenge_mm": null, "gewicht_g": null }
+      ]
+    }
+  ],
+
+  "addonModules": [
+    {
+      "id": "grundrahmen-rc",
+      "name": "Grundrahmen RC (Längsträger)",
+      "description": "2× Profil 45x45 Länge 1060mm mit Verbindern — Bodenrahmen-Gruppe.",
+      "artikelnr": "20.1033/0",
+      "mesh": "20_1033_0__RC__6.glb",
+      "dimensions_mm": { "x": 1105, "y": 800, "z": 45 },
+      "weight_g": null,
+      "fangpunkte": [
+        { "id": "fp-top-left",  "position": [0, -400, 45],    "axis": "z", "kind": "module-mount" },
+        { "id": "fp-top-right", "position": [1105, -400, 45],  "axis": "z", "kind": "module-mount" }
+      ],
+      "bom": [
+        { "artikelnr": "20.1033/0", "benennung": "Profil 45x45, Länge 1060mm (Grundrahmen)", "menge": 2, "laenge_mm": 1060, "gewicht_g": null }
+      ]
+    },
+    {
+      "id": "grundebene-stapler",
+      "name": "Grundebene mit Stapleraufnahme",
+      "description": "Stapleraufnahme-Grundebene (29.0946/0). 2× Stapleraufnahme 230×140×800mm + 12× Schrauben+Gleitmuttern-Satz.",
+      "artikelnr": "29.0946/0",
+      "mesh": "29_0946_0.glb",
+      "dimensions_mm": { "x": 230, "y": 140, "z": 800 },
+      "weight_g": null,
+      "fangpunkte": [],
+      "bom": [
+        { "artikelnr": "29.0946/0", "benennung": "Stapleraufnahme", "menge": 2, "laenge_mm": null, "gewicht_g": null },
+        { "artikelnr": "MTW-1-00171606", "benennung": "Schraube+Gleitmuttern-Satz FB", "menge": 12, "laenge_mm": null, "gewicht_g": null }
+      ]
+    },
+    {
+      "id": "kranse-drahtschleife",
+      "name": "Kranse (Drahtschleife)",
+      "description": "Kranse mit Drahtschlaufe M12, Anschlussplatte 45x90 und Befestigungsmaterial (29.0947/0).",
+      "artikelnr": "29.0947/0",
+      "mesh": "29_0947_0.glb",
+      "dimensions_mm": { "x": 90, "y": 180, "z": 85 },
+      "weight_g": null,
+      "fangpunkte": [],
+      "bom": [
+        { "artikelnr": "29.0947/0", "benennung": "Kranse zu Rollcontainer", "menge": 1, "laenge_mm": null, "gewicht_g": null },
+        { "artikelnr": "00000856", "benennung": "Anschlussplatte 45x90 M12", "menge": 1, "laenge_mm": null, "gewicht_g": null },
+        { "artikelnr": "00000039", "benennung": "Gleitmutter M08x13", "menge": 2, "laenge_mm": null, "gewicht_g": null },
+        { "artikelnr": "MTW-1-00012124", "benennung": "Sechskantmutter M12", "menge": 1, "laenge_mm": null, "gewicht_g": null },
+        { "artikelnr": "00014012", "benennung": "Unterlegscheibe DIN 125 A13", "menge": 1, "laenge_mm": null, "gewicht_g": null },
+        { "artikelnr": "00000085", "benennung": "Zylinderkopfschraube M8x22", "menge": 2, "laenge_mm": null, "gewicht_g": null }
+      ]
+    }
+  ],
+
+  "profiles": [
+    {
+      "id": "profil-45x45",
+      "artikelnr": "22.1067/2",
+      "benennung": "Aluprofil 45x45",
+      "cross_section_mm": [45, 45],
+      "gewicht_g_per_mm": null,
+      "parametric": { "axis": "z", "min_mm": 100, "max_mm": 3000, "default_mm": 710 },
+      "mesh": null,
+      "thumbnail": null
+    }
+  ],
+
+  "connectors": [
+    {
+      "id": "verbinder-45x45",
+      "artikelnr": "verbinder-45x45",
+      "benennung": "Eckverbinderplatte 45x45",
+      "dimensions_mm": [45, 45, 3],
+      "gewicht_g": null,
+      "mesh": null
+    },
+    {
+      "id": "gleitmutter-m8",
+      "artikelnr": "gleitmutter-m8",
+      "benennung": "Gleitmutter M8x13",
+      "dimensions_mm": [13, 13, 12],
+      "gewicht_g": null,
+      "mesh": null
+    }
+  ],
+
+  "meshAssets": {
+    "22_1067_2_13.glb": { "size_kb": 618, "source_step": "22_1067_2_13.stp", "meshes": 10, "description": "Rahmengestell LR2 V13 (520mm)" },
+    "22_1067_2_14.glb": { "size_kb": 618, "source_step": "22_1067_2_14.stp", "meshes": 10, "description": "Rahmengestell LR2 V14 (747mm)" },
+    "29_0815_0_2.glb":  { "size_kb": 13075, "source_step": "29_0815_0_2.stp", "meshes": 87, "description": "Rollcontainer komplett V2 (87 Teile)" },
+    "29_0815_0_3.glb":  { "size_kb": 13522, "source_step": "29_0815_0_3.stp", "meshes": 75, "description": "Rollcontainer komplett V3 (75 Teile)" },
+    "29_0874_0_1.glb":  { "size_kb": 13314, "source_step": "29_0874_0_1.stp", "meshes": 108, "description": "Rollcontainer komplett V1 (108 Teile, Referenz)" },
+    "20_1033_0__RC__6.glb": { "size_kb": 380, "source_step": "20_1033_0__RC__6.stp", "meshes": 3, "description": "Grundrahmen RC (2× Längsprofil)" },
+    "29_0946_0.glb":    { "size_kb": 256, "source_step": "29_0946_0.stp", "meshes": 38, "description": "Grundebene/Stapleraufnahme" },
+    "29_0947_0.glb":    { "size_kb": 2522, "source_step": "29_0947_0.step", "meshes": 8, "description": "Kranse (Drahtschleife)" },
+    "29_0888_0_7.glb":  { "size_kb": 253, "source_step": "29_0888_0_7.stp", "meshes": 6, "description": "Gleitplatte/Ebene" },
+    "29_0890_0_8.glb":  { "size_kb": 784, "source_step": "29_0890_0_8.stp", "meshes": 1, "description": "Einzelprofil 800mm" }
+  }
+}

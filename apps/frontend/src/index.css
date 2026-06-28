@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --brand-navy: #10233e;
+  --brand-orange: #c96b14;
+  --surface: #f8f9fb;
+  --surface-dark: #1a1a2e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--surface);
+  color: #222;
+}
+
+/* 3D viewer fills its container */
+.viewer-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Module card hover */
+.module-card {
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+.module-card:hover {
+  border-color: var(--brand-orange);
+  transform: translateY(-2px);
+}
+.module-card.selected {
+  border-color: var(--brand-orange);
+  background: #fff7ed;
+}
+
+/* BOM table */
+.bom-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.bom-table th {
+  text-align: left;
+  padding: 0.4rem 0.6rem;
+  border-bottom: 2px solid var(--brand-navy);
+  font-weight: 600;
+  color: var(--brand-navy);
+}
+.bom-table td {
+  padding: 0.35rem 0.6rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+.bom-table tr:hover td {
+  background: #fef3c7;
+}

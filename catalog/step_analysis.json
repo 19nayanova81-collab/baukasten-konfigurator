@@ -1,0 +1,2430 @@
+{
+  "29_0874_0_1.stp": {
+    "file": "29_0874_0_1.stp",
+    "size_mb": 9.18,
+    "entity_type_counts": {
+      "CARTESIAN_POINT": 28949,
+      "DIRECTION": 27780,
+      "ORIENTED_EDGE": 26418,
+      "EDGE_CURVE": 13205,
+      "AXIS2_PLACEMENT_3D": 9804,
+      "VERTEX_POINT": 8609,
+      "LINE": 8172,
+      "VECTOR": 8172,
+      "EDGE_LOOP": 5476,
+      "STYLED_ITEM": 5071,
+      "PRESENTATION_STYLE_ASSIGNMENT": 5071,
+      "SURFACE_STYLE_USAGE": 5071,
+      "SURFACE_SIDE_STYLE": 5071,
+      "SURFACE_STYLE_FILL_AREA": 5071,
+      "FILL_AREA_STYLE": 5071,
+      "FILL_AREA_STYLE_COLOUR": 5071,
+      "COLOUR_RGB": 5071,
+      "ADVANCED_FACE": 4957,
+      "FACE_OUTER_BOUND": 4957,
+      "CIRCLE": 4657,
+      "PLANE": 2405,
+      "CYLINDRICAL_SURFACE": 2070,
+      "FACE_BOUND": 519,
+      "CONICAL_SURFACE": 330,
+      "TOROIDAL_SURFACE": 152,
+      "MANIFOLD_SOLID_BREP": 114,
+      "CLOSED_SHELL": 114,
+      "PRODUCT_DEFINITION_CONTEXT": 108,
+      "APPLICATION_PROTOCOL_DEFINITION": 108,
+      "PRODUCT_CATEGORY_RELATIONSHIP": 108,
+      "SHAPE_DEFINITION_REPRESENTATION": 108,
+      "APPLICATION_CONTEXT": 108,
+      "PRODUCT_CATEGORY": 108,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 108,
+      "PRODUCT_DEFINITION_SHAPE": 108,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 108,
+      "PRODUCT": 108,
+      "PRODUCT_DEFINITION": 108,
+      "PRODUCT_CONTEXT": 108,
+      "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 108,
+      "ELLIPSE": 82,
+      "B_SPLINE_CURVE_WITH_KNOTS": 66,
+      "DIMENSIONAL_EXPONENTS": 2,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 1,
+      "LENGTH_MEASURE_WITH_UNIT": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 114,
+    "solids": [
+      {
+        "id": "6334",
+        "name": "2026_06_27_19_55_57_0472",
+        "shell_ref": "#16961"
+      },
+      {
+        "id": "6612",
+        "name": "2026_06_27_19_55_57_0485",
+        "shell_ref": "#17387"
+      },
+      {
+        "id": "6890",
+        "name": "2026_06_27_19_55_57_0501",
+        "shell_ref": "#17813"
+      },
+      {
+        "id": "7168",
+        "name": "2026_06_27_19_55_57_0517",
+        "shell_ref": "#18239"
+      },
+      {
+        "id": "7446",
+        "name": "2026_06_27_19_55_57_0533",
+        "shell_ref": "#18665"
+      },
+      {
+        "id": "7724",
+        "name": "2026_06_27_19_55_57_0549",
+        "shell_ref": "#19091"
+      },
+      {
+        "id": "8002",
+        "name": "2026_06_27_19_55_57_0565",
+        "shell_ref": "#19517"
+      },
+      {
+        "id": "8280",
+        "name": "2026_06_27_19_55_57_0581",
+        "shell_ref": "#19943"
+      },
+      {
+        "id": "8558",
+        "name": "2026_06_27_19_55_57_0596",
+        "shell_ref": "#20369"
+      },
+      {
+        "id": "8836",
+        "name": "2026_06_27_19_55_57_0612",
+        "shell_ref": "#20795"
+      },
+      {
+        "id": "9114",
+        "name": "2026_06_27_19_55_57_0628",
+        "shell_ref": "#21221"
+      },
+      {
+        "id": "9568",
+        "name": "2026_06_27_19_55_57_0644",
+        "shell_ref": "#21915"
+      },
+      {
+        "id": "10022",
+        "name": "2026_06_27_19_55_57_0660",
+        "shell_ref": "#22609"
+      },
+      {
+        "id": "10038",
+        "name": "2026_06_27_19_55_57_0676",
+        "shell_ref": "#22632"
+      },
+      {
+        "id": "10054",
+        "name": "2026_06_27_19_55_57_0692",
+        "shell_ref": "#22655"
+      },
+      {
+        "id": "10072",
+        "name": "2026_06_27_19_55_57_0708",
+        "shell_ref": "#22681"
+      },
+      {
+        "id": "10090",
+        "name": "2026_06_27_19_55_57_0723",
+        "shell_ref": "#22707"
+      },
+      {
+        "id": "10132",
+        "name": "2026_06_27_19_55_57_0739",
+        "shell_ref": "#22775"
+      },
+      {
+        "id": "10166",
+        "name": "2026_06_27_19_55_57_0756",
+        "shell_ref": "#22827"
+      },
+      {
+        "id": "10200",
+        "name": "2026_06_27_19_55_57_0771",
+        "shell_ref": "#22879"
+      },
+      {
+        "id": "10242",
+        "name": "2026_06_27_19_55_57_0787",
+        "shell_ref": "#22947"
+      },
+      {
+        "id": "10276",
+        "name": "2026_06_27_19_55_57_0803",
+        "shell_ref": "#22999"
+      },
+      {
+        "id": "10310",
+        "name": "2026_06_27_19_55_57_0820",
+        "shell_ref": "#23051"
+      },
+      {
+        "id": "10342",
+        "name": "2026_06_27_19_55_57_0835",
+        "shell_ref": "#23101"
+      },
+      {
+        "id": "10376",
+        "name": "2026_06_27_19_55_57_0851",
+        "shell_ref": "#23153"
+      },
+      {
+        "id": "10408",
+        "name": "2026_06_27_19_55_57_0867",
+        "shell_ref": "#23203"
+      },
+      {
+        "id": "10442",
+        "name": "2026_06_27_19_55_57_0883",
+        "shell_ref": "#23255"
+      },
+      {
+        "id": "10474",
+        "name": "2026_06_27_19_55_57_0899",
+        "shell_ref": "#23305"
+      },
+      {
+        "id": "10508",
+        "name": "2026_06_27_19_55_57_0915",
+        "shell_ref": "#23357"
+      },
+      {
+        "id": "10540",
+        "name": "2026_06_27_19_55_57_0931",
+        "shell_ref": "#23407"
+      },
+      {
+        "id": "10574",
+        "name": "2026_06_27_19_55_57_0946",
+        "shell_ref": "#23459"
+      },
+      {
+        "id": "10606",
+        "name": "2026_06_27_19_55_57_0963",
+        "shell_ref": "#23509"
+      },
+      {
+        "id": "10640",
+        "name": "2026_06_27_19_55_57_0978",
+        "shell_ref": "#23561"
+      },
+      {
+        "id": "10672",
+        "name": "2026_06_27_19_55_57_0994",
+        "shell_ref": "#23611"
+      },
+      {
+        "id": "10706",
+        "name": "2026_06_27_19_55_58_0010",
+        "shell_ref": "#23663"
+      },
+      {
+        "id": "10738",
+        "name": "2026_06_27_19_55_58_0026",
+        "shell_ref": "#23713"
+      },
+      {
+        "id": "10772",
+        "name": "2026_06_27_19_55_58_0042",
+        "shell_ref": "#23765"
+      },
+      {
+        "id": "10804",
+        "name": "2026_06_27_19_55_58_0058",
+        "shell_ref": "#23815"
+      },
+      {
+        "id": "10838",
+        "name": "2026_06_27_19_55_58_0074",
+        "shell_ref": "#23867"
+      },
+      {
+        "id": "10870",
+        "name": "2026_06_27_19_55_58_0090",
+        "shell_ref": "#23917"
+      },
+      {
+        "id": "10904",
+        "name": "2026_06_27_19_55_58_0106",
+        "shell_ref": "#23969"
+      },
+      {
+        "id": "10936",
+        "name": "2026_06_27_19_55_58_0122",
+        "shell_ref": "#24019"
+      },
+      {
+        "id": "10970",
+        "name": "2026_06_27_19_55_58_0137",
+        "shell_ref": "#24071"
+      },
+      {
+        "id": "11048",
+        "name": "2026_06_27_19_55_58_0154",
+        "shell_ref": "#24189"
+      },
+      {
+        "id": "11110",
+        "name": "2026_06_27_19_55_58_0169",
+        "shell_ref": "#24283"
+      },
+      {
+        "id": "11112",
+        "name": "2026_06_27_19_55_58_0169",
+        "shell_ref": "#24285"
+      },
+      {
+        "id": "11190",
+        "name": "2026_06_27_19_55_58_0185",
+        "shell_ref": "#24403"
+      },
+      {
+        "id": "11252",
+        "name": "2026_06_27_19_55_58_0201",
+        "shell_ref": "#24497"
+      },
+      {
+        "id": "11254",
+        "name": "2026_06_27_19_55_58_0201",
+        "shell_ref": "#24499"
+      },
+      {
+        "id": "11290",
+        "name": "2026_06_27_19_55_58_0217",
+        "shell_ref": "#24558"
+      }
+    ],
+    "placement_count": 9804,
+    "step_filename_original": "cctmp_0B4671B9-B116-458F-87CF-6B6B389D7C5E_2026_06_27_19_55_59_0193_18864..stp",
+    "step_description": "STEP AP214",
+    "organization": "MiniTec Maschinenbau GmbH & Co.KG",
+    "solid_details": [
+      {
+        "entity_id": "6334",
+        "name": "2026_06_27_19_55_57_0472",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "6612",
+        "name": "2026_06_27_19_55_57_0485",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "6890",
+        "name": "2026_06_27_19_55_57_0501",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "7168",
+        "name": "2026_06_27_19_55_57_0517",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "7446",
+        "name": "2026_06_27_19_55_57_0533",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "7724",
+        "name": "2026_06_27_19_55_57_0549",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8002",
+        "name": "2026_06_27_19_55_57_0565",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8280",
+        "name": "2026_06_27_19_55_57_0581",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8558",
+        "name": "2026_06_27_19_55_57_0596",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8836",
+        "name": "2026_06_27_19_55_57_0612",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9114",
+        "name": "2026_06_27_19_55_57_0628",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9568",
+        "name": "2026_06_27_19_55_57_0644",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "10022",
+        "name": "2026_06_27_19_55_57_0660",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "10038",
+        "name": "2026_06_27_19_55_57_0676",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "10054",
+        "name": "2026_06_27_19_55_57_0692",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "10072",
+        "name": "2026_06_27_19_55_57_0708",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "10090",
+        "name": "2026_06_27_19_55_57_0723",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "10132",
+        "name": "2026_06_27_19_55_57_0739",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "10166",
+        "name": "2026_06_27_19_55_57_0756",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "10200",
+        "name": "2026_06_27_19_55_57_0771",
+        "is_anonymized": true,
+        "is_real_name": false
+      }
+    ]
+  },
+  "29_0815_0_2.stp": {
+    "file": "29_0815_0_2.stp",
+    "size_mb": 8.38,
+    "entity_type_counts": {
+      "CARTESIAN_POINT": 26532,
+      "DIRECTION": 25445,
+      "ORIENTED_EDGE": 24428,
+      "EDGE_CURVE": 12210,
+      "AXIS2_PLACEMENT_3D": 8922,
+      "VERTEX_POINT": 7951,
+      "LINE": 7601,
+      "VECTOR": 7601,
+      "EDGE_LOOP": 4935,
+      "STYLED_ITEM": 4611,
+      "PRESENTATION_STYLE_ASSIGNMENT": 4611,
+      "SURFACE_STYLE_USAGE": 4611,
+      "SURFACE_SIDE_STYLE": 4611,
+      "SURFACE_STYLE_FILL_AREA": 4611,
+      "FILL_AREA_STYLE": 4611,
+      "FILL_AREA_STYLE_COLOUR": 4611,
+      "COLOUR_RGB": 4611,
+      "ADVANCED_FACE": 4520,
+      "FACE_OUTER_BOUND": 4520,
+      "CIRCLE": 4229,
+      "PLANE": 2201,
+      "CYLINDRICAL_SURFACE": 1845,
+      "FACE_BOUND": 415,
+      "CONICAL_SURFACE": 320,
+      "TOROIDAL_SURFACE": 154,
+      "MANIFOLD_SOLID_BREP": 91,
+      "CLOSED_SHELL": 91,
+      "PRODUCT_DEFINITION_CONTEXT": 87,
+      "APPLICATION_PROTOCOL_DEFINITION": 87,
+      "PRODUCT_CATEGORY_RELATIONSHIP": 87,
+      "SHAPE_DEFINITION_REPRESENTATION": 87,
+      "APPLICATION_CONTEXT": 87,
+      "PRODUCT_CATEGORY": 87,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 87,
+      "PRODUCT_DEFINITION_SHAPE": 87,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 87,
+      "PRODUCT": 87,
+      "PRODUCT_DEFINITION": 87,
+      "PRODUCT_CONTEXT": 87,
+      "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 87,
+      "ELLIPSE": 86,
+      "B_SPLINE_CURVE_WITH_KNOTS": 64,
+      "DIMENSIONAL_EXPONENTS": 2,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 1,
+      "LENGTH_MEASURE_WITH_UNIT": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 91,
+    "solids": [
+      {
+        "id": "5685",
+        "name": "2026_06_27_20_01_27_0951",
+        "shell_ref": "#15329"
+      },
+      {
+        "id": "5963",
+        "name": "2026_06_27_20_01_27_0964",
+        "shell_ref": "#15755"
+      },
+      {
+        "id": "6241",
+        "name": "2026_06_27_20_01_27_0979",
+        "shell_ref": "#16181"
+      },
+      {
+        "id": "6519",
+        "name": "2026_06_27_20_01_27_0995",
+        "shell_ref": "#16607"
+      },
+      {
+        "id": "6797",
+        "name": "2026_06_27_20_01_28_0010",
+        "shell_ref": "#17033"
+      },
+      {
+        "id": "7075",
+        "name": "2026_06_27_20_01_28_0026",
+        "shell_ref": "#17459"
+      },
+      {
+        "id": "7353",
+        "name": "2026_06_27_20_01_28_0042",
+        "shell_ref": "#17885"
+      },
+      {
+        "id": "7631",
+        "name": "2026_06_27_20_01_28_0058",
+        "shell_ref": "#18311"
+      },
+      {
+        "id": "7909",
+        "name": "2026_06_27_20_01_28_0074",
+        "shell_ref": "#18737"
+      },
+      {
+        "id": "8187",
+        "name": "2026_06_27_20_01_28_0090",
+        "shell_ref": "#19163"
+      },
+      {
+        "id": "8465",
+        "name": "2026_06_27_20_01_28_0106",
+        "shell_ref": "#19589"
+      },
+      {
+        "id": "8919",
+        "name": "2026_06_27_20_01_28_0122",
+        "shell_ref": "#20283"
+      },
+      {
+        "id": "9373",
+        "name": "2026_06_27_20_01_28_0138",
+        "shell_ref": "#20977"
+      },
+      {
+        "id": "9389",
+        "name": "2026_06_27_20_01_28_0154",
+        "shell_ref": "#21000"
+      },
+      {
+        "id": "9405",
+        "name": "2026_06_27_20_01_28_0170",
+        "shell_ref": "#21023"
+      },
+      {
+        "id": "9423",
+        "name": "2026_06_27_20_01_28_0186",
+        "shell_ref": "#21049"
+      },
+      {
+        "id": "9465",
+        "name": "2026_06_27_20_01_28_0201",
+        "shell_ref": "#21117"
+      },
+      {
+        "id": "9499",
+        "name": "2026_06_27_20_01_28_0218",
+        "shell_ref": "#21169"
+      },
+      {
+        "id": "9533",
+        "name": "2026_06_27_20_01_28_0234",
+        "shell_ref": "#21221"
+      },
+      {
+        "id": "9575",
+        "name": "2026_06_27_20_01_28_0250",
+        "shell_ref": "#21289"
+      },
+      {
+        "id": "9609",
+        "name": "2026_06_27_20_01_28_0265",
+        "shell_ref": "#21341"
+      },
+      {
+        "id": "9643",
+        "name": "2026_06_27_20_01_28_0281",
+        "shell_ref": "#21393"
+      },
+      {
+        "id": "9675",
+        "name": "2026_06_27_20_01_28_0297",
+        "shell_ref": "#21443"
+      },
+      {
+        "id": "9709",
+        "name": "2026_06_27_20_01_28_0313",
+        "shell_ref": "#21495"
+      },
+      {
+        "id": "9741",
+        "name": "2026_06_27_20_01_28_0329",
+        "shell_ref": "#21545"
+      },
+      {
+        "id": "9775",
+        "name": "2026_06_27_20_01_28_0345",
+        "shell_ref": "#21597"
+      },
+      {
+        "id": "9807",
+        "name": "2026_06_27_20_01_28_0360",
+        "shell_ref": "#21647"
+      },
+      {
+        "id": "9841",
+        "name": "2026_06_27_20_01_28_0376",
+        "shell_ref": "#21699"
+      },
+      {
+        "id": "9873",
+        "name": "2026_06_27_20_01_28_0393",
+        "shell_ref": "#21749"
+      },
+      {
+        "id": "9907",
+        "name": "2026_06_27_20_01_28_0409",
+        "shell_ref": "#21801"
+      },
+      {
+        "id": "9939",
+        "name": "2026_06_27_20_01_28_0425",
+        "shell_ref": "#21851"
+      },
+      {
+        "id": "9973",
+        "name": "2026_06_27_20_01_28_0441",
+        "shell_ref": "#21903"
+      },
+      {
+        "id": "10005",
+        "name": "2026_06_27_20_01_28_0457",
+        "shell_ref": "#21953"
+      },
+      {
+        "id": "10039",
+        "name": "2026_06_27_20_01_28_0473",
+        "shell_ref": "#22005"
+      },
+      {
+        "id": "10071",
+        "name": "2026_06_27_20_01_28_0489",
+        "shell_ref": "#22055"
+      },
+      {
+        "id": "10105",
+        "name": "2026_06_27_20_01_28_0506",
+        "shell_ref": "#22107"
+      },
+      {
+        "id": "10137",
+        "name": "2026_06_27_20_01_28_0521",
+        "shell_ref": "#22157"
+      },
+      {
+        "id": "10171",
+        "name": "2026_06_27_20_01_28_0537",
+        "shell_ref": "#22209"
+      },
+      {
+        "id": "10203",
+        "name": "2026_06_27_20_01_28_0553",
+        "shell_ref": "#22259"
+      },
+      {
+        "id": "10237",
+        "name": "2026_06_27_20_01_28_0562",
+        "shell_ref": "#22311"
+      },
+      {
+        "id": "10269",
+        "name": "2026_06_27_20_01_28_0569",
+        "shell_ref": "#22361"
+      },
+      {
+        "id": "10303",
+        "name": "2026_06_27_20_01_28_0585",
+        "shell_ref": "#22413"
+      },
+      {
+        "id": "10381",
+        "name": "2026_06_27_20_01_28_0601",
+        "shell_ref": "#22531"
+      },
+      {
+        "id": "10443",
+        "name": "2026_06_27_20_01_28_0617",
+        "shell_ref": "#22625"
+      },
+      {
+        "id": "10445",
+        "name": "2026_06_27_20_01_28_0617",
+        "shell_ref": "#22627"
+      },
+      {
+        "id": "10523",
+        "name": "2026_06_27_20_01_28_0633",
+        "shell_ref": "#22745"
+      },
+      {
+        "id": "10585",
+        "name": "2026_06_27_20_01_28_0649",
+        "shell_ref": "#22839"
+      },
+      {
+        "id": "10587",
+        "name": "2026_06_27_20_01_28_0649",
+        "shell_ref": "#22841"
+      },
+      {
+        "id": "10623",
+        "name": "2026_06_27_20_01_28_0665",
+        "shell_ref": "#22900"
+      },
+      {
+        "id": "10659",
+        "name": "2026_06_27_20_01_28_0681",
+        "shell_ref": "#22959"
+      }
+    ],
+    "placement_count": 8922,
+    "step_filename_original": "cctmp_CA09F566-2B8A-441E-B5CD-ABAF4CC930CA_2026_06_27_20_01_29_0291_66744..stp",
+    "step_description": "STEP AP214",
+    "organization": "MiniTec Maschinenbau GmbH & Co.KG",
+    "solid_details": [
+      {
+        "entity_id": "5685",
+        "name": "2026_06_27_20_01_27_0951",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "5963",
+        "name": "2026_06_27_20_01_27_0964",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "6241",
+        "name": "2026_06_27_20_01_27_0979",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "6519",
+        "name": "2026_06_27_20_01_27_0995",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "6797",
+        "name": "2026_06_27_20_01_28_0010",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "7075",
+        "name": "2026_06_27_20_01_28_0026",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "7353",
+        "name": "2026_06_27_20_01_28_0042",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "7631",
+        "name": "2026_06_27_20_01_28_0058",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "7909",
+        "name": "2026_06_27_20_01_28_0074",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8187",
+        "name": "2026_06_27_20_01_28_0090",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8465",
+        "name": "2026_06_27_20_01_28_0106",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8919",
+        "name": "2026_06_27_20_01_28_0122",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9373",
+        "name": "2026_06_27_20_01_28_0138",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9389",
+        "name": "2026_06_27_20_01_28_0154",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9405",
+        "name": "2026_06_27_20_01_28_0170",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9423",
+        "name": "2026_06_27_20_01_28_0186",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9465",
+        "name": "2026_06_27_20_01_28_0201",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9499",
+        "name": "2026_06_27_20_01_28_0218",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9533",
+        "name": "2026_06_27_20_01_28_0234",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "9575",
+        "name": "2026_06_27_20_01_28_0250",
+        "is_anonymized": true,
+        "is_real_name": false
+      }
+    ]
+  },
+  "29_0815_0_3.stp": {
+    "file": "29_0815_0_3.stp",
+    "size_mb": 6.61,
+    "entity_type_counts": {
+      "CARTESIAN_POINT": 20915,
+      "DIRECTION": 20480,
+      "ORIENTED_EDGE": 19304,
+      "EDGE_CURVE": 9652,
+      "AXIS2_PLACEMENT_3D": 7315,
+      "VERTEX_POINT": 6294,
+      "LINE": 5850,
+      "VECTOR": 5850,
+      "EDGE_LOOP": 4000,
+      "STYLED_ITEM": 3711,
+      "PRESENTATION_STYLE_ASSIGNMENT": 3711,
+      "SURFACE_STYLE_USAGE": 3711,
+      "SURFACE_SIDE_STYLE": 3711,
+      "SURFACE_STYLE_FILL_AREA": 3711,
+      "FILL_AREA_STYLE": 3711,
+      "FILL_AREA_STYLE_COLOUR": 3711,
+      "COLOUR_RGB": 3711,
+      "ADVANCED_FACE": 3626,
+      "FACE_OUTER_BOUND": 3626,
+      "CIRCLE": 3544,
+      "PLANE": 1696,
+      "CYLINDRICAL_SURFACE": 1534,
+      "FACE_BOUND": 374,
+      "CONICAL_SURFACE": 248,
+      "TOROIDAL_SURFACE": 148,
+      "MANIFOLD_SOLID_BREP": 85,
+      "CLOSED_SHELL": 85,
+      "PRODUCT_DEFINITION_CONTEXT": 75,
+      "APPLICATION_PROTOCOL_DEFINITION": 75,
+      "PRODUCT_CATEGORY_RELATIONSHIP": 75,
+      "SHAPE_DEFINITION_REPRESENTATION": 75,
+      "APPLICATION_CONTEXT": 75,
+      "PRODUCT_CATEGORY": 75,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 75,
+      "PRODUCT_DEFINITION_SHAPE": 75,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 75,
+      "PRODUCT": 75,
+      "PRODUCT_DEFINITION": 75,
+      "PRODUCT_CONTEXT": 75,
+      "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 75,
+      "ELLIPSE": 70,
+      "B_SPLINE_CURVE_WITH_KNOTS": 44,
+      "DIMENSIONAL_EXPONENTS": 2,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 1,
+      "LENGTH_MEASURE_WITH_UNIT": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 85,
+    "solids": [
+      {
+        "id": "4677",
+        "name": "2026_06_27_20_08_06_0861",
+        "shell_ref": "#12485"
+      },
+      {
+        "id": "4955",
+        "name": "2026_06_27_20_08_06_0876",
+        "shell_ref": "#12911"
+      },
+      {
+        "id": "5233",
+        "name": "2026_06_27_20_08_06_0892",
+        "shell_ref": "#13337"
+      },
+      {
+        "id": "5511",
+        "name": "2026_06_27_20_08_06_0908",
+        "shell_ref": "#13763"
+      },
+      {
+        "id": "5789",
+        "name": "2026_06_27_20_08_06_0925",
+        "shell_ref": "#14189"
+      },
+      {
+        "id": "6067",
+        "name": "2026_06_27_20_08_06_0940",
+        "shell_ref": "#14615"
+      },
+      {
+        "id": "6345",
+        "name": "2026_06_27_20_08_06_0956",
+        "shell_ref": "#15041"
+      },
+      {
+        "id": "6623",
+        "name": "2026_06_27_20_08_06_0971",
+        "shell_ref": "#15467"
+      },
+      {
+        "id": "6901",
+        "name": "2026_06_27_20_08_06_0987",
+        "shell_ref": "#15893"
+      },
+      {
+        "id": "7179",
+        "name": "2026_06_27_20_08_07_0003",
+        "shell_ref": "#16319"
+      },
+      {
+        "id": "7633",
+        "name": "2026_06_27_20_08_07_0019",
+        "shell_ref": "#17013"
+      },
+      {
+        "id": "8087",
+        "name": "2026_06_27_20_08_07_0035",
+        "shell_ref": "#17707"
+      },
+      {
+        "id": "8103",
+        "name": "2026_06_27_20_08_07_0051",
+        "shell_ref": "#17730"
+      },
+      {
+        "id": "8119",
+        "name": "2026_06_27_20_08_07_0067",
+        "shell_ref": "#17753"
+      },
+      {
+        "id": "8137",
+        "name": "2026_06_27_20_08_07_0083",
+        "shell_ref": "#17779"
+      },
+      {
+        "id": "8179",
+        "name": "2026_06_27_20_08_07_0099",
+        "shell_ref": "#17847"
+      },
+      {
+        "id": "8213",
+        "name": "2026_06_27_20_08_07_0115",
+        "shell_ref": "#17899"
+      },
+      {
+        "id": "8247",
+        "name": "2026_06_27_20_08_07_0130",
+        "shell_ref": "#17951"
+      },
+      {
+        "id": "8289",
+        "name": "2026_06_27_20_08_07_0146",
+        "shell_ref": "#18019"
+      },
+      {
+        "id": "8323",
+        "name": "2026_06_27_20_08_07_0162",
+        "shell_ref": "#18071"
+      },
+      {
+        "id": "8357",
+        "name": "2026_06_27_20_08_07_0178",
+        "shell_ref": "#18123"
+      },
+      {
+        "id": "8389",
+        "name": "2026_06_27_20_08_07_0194",
+        "shell_ref": "#18173"
+      },
+      {
+        "id": "8423",
+        "name": "2026_06_27_20_08_07_0210",
+        "shell_ref": "#18225"
+      },
+      {
+        "id": "8455",
+        "name": "2026_06_27_20_08_07_0226",
+        "shell_ref": "#18275"
+      },
+      {
+        "id": "8489",
+        "name": "2026_06_27_20_08_07_0242",
+        "shell_ref": "#18327"
+      },
+      {
+        "id": "8521",
+        "name": "2026_06_27_20_08_07_0258",
+        "shell_ref": "#18377"
+      },
+      {
+        "id": "8555",
+        "name": "2026_06_27_20_08_07_0274",
+        "shell_ref": "#18429"
+      },
+      {
+        "id": "8587",
+        "name": "2026_06_27_20_08_07_0289",
+        "shell_ref": "#18479"
+      },
+      {
+        "id": "8621",
+        "name": "2026_06_27_20_08_07_0306",
+        "shell_ref": "#18531"
+      },
+      {
+        "id": "8653",
+        "name": "2026_06_27_20_08_07_0321",
+        "shell_ref": "#18581"
+      },
+      {
+        "id": "8687",
+        "name": "2026_06_27_20_08_07_0337",
+        "shell_ref": "#18633"
+      },
+      {
+        "id": "8719",
+        "name": "2026_06_27_20_08_07_0353",
+        "shell_ref": "#18683"
+      },
+      {
+        "id": "8753",
+        "name": "2026_06_27_20_08_07_0369",
+        "shell_ref": "#18735"
+      },
+      {
+        "id": "8785",
+        "name": "2026_06_27_20_08_07_0385",
+        "shell_ref": "#18785"
+      },
+      {
+        "id": "8819",
+        "name": "2026_06_27_20_08_07_0401",
+        "shell_ref": "#18837"
+      },
+      {
+        "id": "8851",
+        "name": "2026_06_27_20_08_07_0416",
+        "shell_ref": "#18887"
+      },
+      {
+        "id": "8885",
+        "name": "2026_06_27_20_08_07_0432",
+        "shell_ref": "#18939"
+      },
+      {
+        "id": "8963",
+        "name": "2026_06_27_20_08_07_0448",
+        "shell_ref": "#19057"
+      },
+      {
+        "id": "9025",
+        "name": "2026_06_27_20_08_07_0464",
+        "shell_ref": "#19151"
+      },
+      {
+        "id": "9027",
+        "name": "2026_06_27_20_08_07_0464",
+        "shell_ref": "#19153"
+      },
+      {
+        "id": "9105",
+        "name": "2026_06_27_20_08_07_0480",
+        "shell_ref": "#19271"
+      },
+      {
+        "id": "9167",
+        "name": "2026_06_27_20_08_07_0496",
+        "shell_ref": "#19365"
+      },
+      {
+        "id": "9169",
+        "name": "2026_06_27_20_08_07_0496",
+        "shell_ref": "#19367"
+      },
+      {
+        "id": "9205",
+        "name": "2026_06_27_20_08_07_0512",
+        "shell_ref": "#19426"
+      },
+      {
+        "id": "9241",
+        "name": "2026_06_27_20_08_07_0528",
+        "shell_ref": "#19485"
+      },
+      {
+        "id": "9263",
+        "name": "2026_06_27_20_08_07_0543",
+        "shell_ref": "#19519"
+      },
+      {
+        "id": "9285",
+        "name": "2026_06_27_20_08_07_0559",
+        "shell_ref": "#19553"
+      },
+      {
+        "id": "9341",
+        "name": "2026_06_27_20_08_07_0574",
+        "shell_ref": "#19643"
+      },
+      {
+        "id": "9397",
+        "name": "2026_06_27_20_08_07_0590",
+        "shell_ref": "#19733"
+      },
+      {
+        "id": "9535",
+        "name": "2026_06_27_20_08_07_0606",
+        "shell_ref": "#19949"
+      }
+    ],
+    "placement_count": 7315,
+    "step_filename_original": "cctmp_9A77AC20-6900-438B-891D-82198F974CF0_2026_06_27_20_08_08_0168_16948..stp",
+    "step_description": "STEP AP214",
+    "organization": "MiniTec Maschinenbau GmbH & Co.KG",
+    "solid_details": [
+      {
+        "entity_id": "4677",
+        "name": "2026_06_27_20_08_06_0861",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "4955",
+        "name": "2026_06_27_20_08_06_0876",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "5233",
+        "name": "2026_06_27_20_08_06_0892",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "5511",
+        "name": "2026_06_27_20_08_06_0908",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "5789",
+        "name": "2026_06_27_20_08_06_0925",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "6067",
+        "name": "2026_06_27_20_08_06_0940",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "6345",
+        "name": "2026_06_27_20_08_06_0956",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "6623",
+        "name": "2026_06_27_20_08_06_0971",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "6901",
+        "name": "2026_06_27_20_08_06_0987",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "7179",
+        "name": "2026_06_27_20_08_07_0003",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "7633",
+        "name": "2026_06_27_20_08_07_0019",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8087",
+        "name": "2026_06_27_20_08_07_0035",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8103",
+        "name": "2026_06_27_20_08_07_0051",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8119",
+        "name": "2026_06_27_20_08_07_0067",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8137",
+        "name": "2026_06_27_20_08_07_0083",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8179",
+        "name": "2026_06_27_20_08_07_0099",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8213",
+        "name": "2026_06_27_20_08_07_0115",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8247",
+        "name": "2026_06_27_20_08_07_0130",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8289",
+        "name": "2026_06_27_20_08_07_0146",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "8323",
+        "name": "2026_06_27_20_08_07_0162",
+        "is_anonymized": true,
+        "is_real_name": false
+      }
+    ]
+  },
+  "29_0888_0_7.stp": {
+    "file": "29_0888_0_7.stp",
+    "size_mb": 0.16,
+    "entity_type_counts": {
+      "DIRECTION": 548,
+      "CARTESIAN_POINT": 502,
+      "ORIENTED_EDGE": 480,
+      "EDGE_CURVE": 240,
+      "AXIS2_PLACEMENT_3D": 194,
+      "LINE": 160,
+      "VECTOR": 160,
+      "VERTEX_POINT": 148,
+      "EDGE_LOOP": 128,
+      "STYLED_ITEM": 114,
+      "PRESENTATION_STYLE_ASSIGNMENT": 114,
+      "SURFACE_STYLE_USAGE": 114,
+      "SURFACE_SIDE_STYLE": 114,
+      "SURFACE_STYLE_FILL_AREA": 114,
+      "FILL_AREA_STYLE": 114,
+      "FILL_AREA_STYLE_COLOUR": 114,
+      "COLOUR_RGB": 114,
+      "ADVANCED_FACE": 108,
+      "FACE_OUTER_BOUND": 108,
+      "CIRCLE": 80,
+      "PLANE": 52,
+      "CONICAL_SURFACE": 32,
+      "CYLINDRICAL_SURFACE": 24,
+      "FACE_BOUND": 20,
+      "PRODUCT_DEFINITION_CONTEXT": 6,
+      "APPLICATION_PROTOCOL_DEFINITION": 6,
+      "PRODUCT_CATEGORY_RELATIONSHIP": 6,
+      "SHAPE_DEFINITION_REPRESENTATION": 6,
+      "APPLICATION_CONTEXT": 6,
+      "PRODUCT_CATEGORY": 6,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 6,
+      "PRODUCT_DEFINITION_SHAPE": 6,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 6,
+      "MANIFOLD_SOLID_BREP": 6,
+      "PRODUCT": 6,
+      "PRODUCT_DEFINITION": 6,
+      "CLOSED_SHELL": 6,
+      "PRODUCT_CONTEXT": 6,
+      "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 6,
+      "DIMENSIONAL_EXPONENTS": 2,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 1,
+      "LENGTH_MEASURE_WITH_UNIT": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 6,
+    "solids": [
+      {
+        "id": "235",
+        "name": "2026_06_27_20_38_15_0338",
+        "shell_ref": "#528"
+      },
+      {
+        "id": "265",
+        "name": "2026_06_27_20_38_15_0354",
+        "shell_ref": "#580"
+      },
+      {
+        "id": "301",
+        "name": "2026_06_27_20_38_15_0369",
+        "shell_ref": "#634"
+      },
+      {
+        "id": "337",
+        "name": "2026_06_27_20_38_15_0385",
+        "shell_ref": "#688"
+      },
+      {
+        "id": "373",
+        "name": "2026_06_27_20_38_15_0401",
+        "shell_ref": "#742"
+      },
+      {
+        "id": "409",
+        "name": "2026_06_27_20_38_15_0417",
+        "shell_ref": "#796"
+      }
+    ],
+    "placement_count": 194,
+    "step_filename_original": "cctmp_F9E2B6C7-BFCD-4F56-8B87-D907F31D297F_2026_06_27_20_38_15_0417_39860..stp",
+    "step_description": "STEP AP214",
+    "organization": "MiniTec Maschinenbau GmbH & Co.KG",
+    "solid_details": [
+      {
+        "entity_id": "235",
+        "name": "2026_06_27_20_38_15_0338",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "265",
+        "name": "2026_06_27_20_38_15_0354",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "301",
+        "name": "2026_06_27_20_38_15_0369",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "337",
+        "name": "2026_06_27_20_38_15_0385",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "373",
+        "name": "2026_06_27_20_38_15_0401",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "409",
+        "name": "2026_06_27_20_38_15_0417",
+        "is_anonymized": true,
+        "is_real_name": false
+      }
+    ]
+  },
+  "29_0890_0_8.stp": {
+    "file": "29_0890_0_8.stp",
+    "size_mb": 0.77,
+    "entity_type_counts": {
+      "CARTESIAN_POINT": 3151,
+      "ORIENTED_EDGE": 2032,
+      "DIRECTION": 1982,
+      "EDGE_CURVE": 1016,
+      "AXIS2_PLACEMENT_3D": 771,
+      "VERTEX_POINT": 648,
+      "EDGE_LOOP": 504,
+      "LINE": 440,
+      "VECTOR": 440,
+      "STYLED_ITEM": 424,
+      "PRESENTATION_STYLE_ASSIGNMENT": 424,
+      "SURFACE_STYLE_USAGE": 424,
+      "SURFACE_SIDE_STYLE": 424,
+      "SURFACE_STYLE_FILL_AREA": 424,
+      "FILL_AREA_STYLE": 424,
+      "FILL_AREA_STYLE_COLOUR": 424,
+      "COLOUR_RGB": 424,
+      "ADVANCED_FACE": 422,
+      "FACE_OUTER_BOUND": 422,
+      "CIRCLE": 348,
+      "PLANE": 202,
+      "CYLINDRICAL_SURFACE": 116,
+      "CONICAL_SURFACE": 96,
+      "FACE_BOUND": 82,
+      "B_SPLINE_CURVE_WITH_KNOTS": 48,
+      "TOROIDAL_SURFACE": 8,
+      "CLOSED_SHELL": 4,
+      "BREP_WITH_VOIDS": 2,
+      "DIMENSIONAL_EXPONENTS": 2,
+      "ORIENTED_CLOSED_SHELL": 2,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "PRODUCT_DEFINITION_CONTEXT": 1,
+      "APPLICATION_PROTOCOL_DEFINITION": 1,
+      "PRODUCT_CATEGORY_RELATIONSHIP": 1,
+      "SHAPE_DEFINITION_REPRESENTATION": 1,
+      "APPLICATION_CONTEXT": 1,
+      "PRODUCT_CATEGORY": 1,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 1,
+      "PRODUCT_DEFINITION_SHAPE": 1,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 1,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 1,
+      "PRODUCT": 1,
+      "PRODUCT_DEFINITION": 1,
+      "LENGTH_MEASURE_WITH_UNIT": 1,
+      "PRODUCT_CONTEXT": 1,
+      "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 0,
+    "solids": [],
+    "placement_count": 771,
+    "step_filename_original": "cctmp_54AA15F1-D2E9-435C-B05C-8EC713CBFB83_2026_06_27_20_38_53_0267_5136..stp",
+    "step_description": "STEP AP214",
+    "organization": "MiniTec Maschinenbau GmbH & Co.KG",
+    "solid_details": []
+  },
+  "29_0946_0.stp": {
+    "file": "29_0946_0.stp",
+    "size_mb": 0.32,
+    "entity_type_counts": {
+      "CARTESIAN_POINT": 1149,
+      "DIRECTION": 1039,
+      "ORIENTED_EDGE": 956,
+      "EDGE_CURVE": 478,
+      "LINE": 353,
+      "VECTOR": 353,
+      "AXIS2_PLACEMENT_3D": 343,
+      "VERTEX_POINT": 301,
+      "EDGE_LOOP": 245,
+      "FACE_OUTER_BOUND": 223,
+      "ADVANCED_FACE": 223,
+      "STYLED_ITEM": 200,
+      "PLANE": 166,
+      "CIRCLE": 97,
+      "CYLINDRICAL_SURFACE": 48,
+      "PRODUCT_DEFINITION_SHAPE": 23,
+      "MANIFOLD_SOLID_BREP": 22,
+      "FACE_BOUND": 22,
+      "CLOSED_SHELL": 22,
+      "ITEM_DEFINED_TRANSFORMATION": 17,
+      "CONTEXT_DEPENDENT_SHAPE_REPRESENTATION": 17,
+      "NEXT_ASSEMBLY_USAGE_OCCURRENCE": 17,
+      "B_SPLINE_CURVE_WITH_KNOTS": 12,
+      "CONICAL_SURFACE": 9,
+      "DERIVED_UNIT_ELEMENT": 8,
+      "PROPERTY_DEFINITION_REPRESENTATION": 8,
+      "REPRESENTATION": 8,
+      "PROPERTY_DEFINITION": 8,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 7,
+      "PRESENTATION_STYLE_ASSIGNMENT": 6,
+      "SURFACE_STYLE_USAGE": 6,
+      "SURFACE_STYLE_RENDERING_WITH_PROPERTIES": 6,
+      "SURFACE_STYLE_TRANSPARENT": 6,
+      "SURFACE_SIDE_STYLE": 6,
+      "SURFACE_STYLE_FILL_AREA": 6,
+      "FILL_AREA_STYLE": 6,
+      "FILL_AREA_STYLE_COLOUR": 6,
+      "COLOUR_RGB": 6,
+      "DATE_TIME_ROLE": 6,
+      "APPLIED_DATE_AND_TIME_ASSIGNMENT": 6,
+      "DATE_AND_TIME": 6,
+      "CALENDAR_DATE": 6,
+      "LOCAL_TIME": 6,
+      "COORDINATED_UNIVERSAL_TIME_OFFSET": 6,
+      "SHAPE_DEFINITION_REPRESENTATION": 6,
+      "SHAPE_REPRESENTATION": 6,
+      "PRODUCT_DEFINITION": 6,
+      "PRODUCT_DEFINITION_FORMATION": 6,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 6,
+      "PRODUCT": 6,
+      "SHAPE_REPRESENTATION_RELATIONSHIP": 4,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 4,
+      "DERIVED_UNIT": 4,
+      "MEASURE_REPRESENTATION_ITEM": 4,
+      "DESCRIPTIVE_REPRESENTATION_ITEM": 4,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "DIMENSIONAL_EXPONENTS": 1,
+      "MASS_MEASURE_WITH_UNIT": 1,
+      "PRODUCT_DEFINITION_CONTEXT": 1,
+      "APPLICATION_PROTOCOL_DEFINITION": 1,
+      "APPLICATION_CONTEXT": 1,
+      "PRODUCT_CONTEXT": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 22,
+    "solids": [
+      {
+        "id": "287",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3811"
+      },
+      {
+        "id": "288",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3812"
+      },
+      {
+        "id": "289",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3813"
+      },
+      {
+        "id": "290",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3814"
+      },
+      {
+        "id": "291",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3815"
+      },
+      {
+        "id": "292",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3816"
+      },
+      {
+        "id": "293",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3817"
+      },
+      {
+        "id": "294",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3818"
+      },
+      {
+        "id": "295",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3819"
+      },
+      {
+        "id": "296",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3820"
+      },
+      {
+        "id": "297",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3821"
+      },
+      {
+        "id": "298",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3822"
+      },
+      {
+        "id": "299",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3823"
+      },
+      {
+        "id": "300",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3824"
+      },
+      {
+        "id": "301",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3825"
+      },
+      {
+        "id": "302",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3826"
+      },
+      {
+        "id": "303",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#3827"
+      },
+      {
+        "id": "304",
+        "name": "Volumenk\\X\\F6rper2",
+        "shell_ref": "#3828"
+      },
+      {
+        "id": "305",
+        "name": "Volumenk\\X\\F6rper3",
+        "shell_ref": "#3829"
+      },
+      {
+        "id": "306",
+        "name": "Volumenk\\X\\F6rper4",
+        "shell_ref": "#3830"
+      },
+      {
+        "id": "307",
+        "name": "Volumenk\\X\\F6rper5",
+        "shell_ref": "#3831"
+      },
+      {
+        "id": "308",
+        "name": "Volumenk\\X\\F6rper6",
+        "shell_ref": "#3832"
+      }
+    ],
+    "placement_count": 343,
+    "solid_details": [
+      {
+        "entity_id": "287",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "288",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "289",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "290",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "291",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "292",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "293",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "294",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "295",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "296",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "297",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "298",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "299",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "300",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "301",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "302",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "303",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "304",
+        "name": "Volumenk\\X\\F6rper2",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "305",
+        "name": "Volumenk\\X\\F6rper3",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "306",
+        "name": "Volumenk\\X\\F6rper4",
+        "is_anonymized": false,
+        "is_real_name": true
+      }
+    ]
+  },
+  "29_0947_0.step": {
+    "file": "29_0947_0.step",
+    "size_mb": 0.21,
+    "entity_type_counts": {
+      "CARTESIAN_POINT": 917,
+      "DIRECTION": 622,
+      "ORIENTED_EDGE": 594,
+      "EDGE_CURVE": 297,
+      "AXIS2_PLACEMENT_3D": 224,
+      "VERTEX_POINT": 192,
+      "LINE": 174,
+      "VECTOR": 174,
+      "EDGE_LOOP": 139,
+      "FACE_OUTER_BOUND": 121,
+      "ADVANCED_FACE": 121,
+      "CIRCLE": 95,
+      "PLANE": 70,
+      "CYLINDRICAL_SURFACE": 30,
+      "FACE_BOUND": 18,
+      "PRODUCT_DEFINITION_SHAPE": 15,
+      "STYLED_ITEM": 13,
+      "DERIVED_UNIT_ELEMENT": 12,
+      "PROPERTY_DEFINITION_REPRESENTATION": 12,
+      "REPRESENTATION": 12,
+      "PROPERTY_DEFINITION": 12,
+      "ITEM_DEFINED_TRANSFORMATION": 8,
+      "CONTEXT_DEPENDENT_SHAPE_REPRESENTATION": 8,
+      "NEXT_ASSEMBLY_USAGE_OCCURRENCE": 8,
+      "CONICAL_SURFACE": 8,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 8,
+      "DATE_TIME_ROLE": 7,
+      "CC_DESIGN_DATE_AND_TIME_ASSIGNMENT": 7,
+      "DATE_AND_TIME": 7,
+      "CALENDAR_DATE": 7,
+      "LOCAL_TIME": 7,
+      "COORDINATED_UNIVERSAL_TIME_OFFSET": 7,
+      "SHAPE_DEFINITION_REPRESENTATION": 7,
+      "SHAPE_REPRESENTATION": 7,
+      "PRODUCT_DEFINITION": 7,
+      "PRODUCT_DEFINITION_FORMATION": 7,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 7,
+      "PRODUCT": 7,
+      "SHAPE_REPRESENTATION_RELATIONSHIP": 6,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 6,
+      "MANIFOLD_SOLID_BREP": 6,
+      "CLOSED_SHELL": 6,
+      "DERIVED_UNIT": 6,
+      "MEASURE_REPRESENTATION_ITEM": 6,
+      "DESCRIPTIVE_REPRESENTATION_ITEM": 6,
+      "PRESENTATION_STYLE_ASSIGNMENT": 6,
+      "SURFACE_STYLE_USAGE": 6,
+      "SURFACE_SIDE_STYLE": 6,
+      "SURFACE_STYLE_FILL_AREA": 6,
+      "FILL_AREA_STYLE": 6,
+      "FILL_AREA_STYLE_COLOUR": 6,
+      "COLOUR_RGB": 6,
+      "SURFACE_STYLE_RENDERING_WITH_PROPERTIES": 4,
+      "SURFACE_STYLE_TRANSPARENT": 4,
+      "SPHERICAL_SURFACE": 4,
+      "TOROIDAL_SURFACE": 2,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "DIMENSIONAL_EXPONENTS": 1,
+      "MASS_MEASURE_WITH_UNIT": 1,
+      "DESIGN_CONTEXT": 1,
+      "APPLICATION_PROTOCOL_DEFINITION": 1,
+      "APPLICATION_CONTEXT": 1,
+      "MECHANICAL_CONTEXT": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 6,
+    "solids": [
+      {
+        "id": "121",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#2156"
+      },
+      {
+        "id": "122",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#2157"
+      },
+      {
+        "id": "123",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#2158"
+      },
+      {
+        "id": "124",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#2159"
+      },
+      {
+        "id": "125",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#2160"
+      },
+      {
+        "id": "126",
+        "name": "Volumenk\\X\\F6rper1",
+        "shell_ref": "#2161"
+      }
+    ],
+    "placement_count": 224,
+    "solid_details": [
+      {
+        "entity_id": "121",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "122",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "123",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "124",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "125",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      },
+      {
+        "entity_id": "126",
+        "name": "Volumenk\\X\\F6rper1",
+        "is_anonymized": false,
+        "is_real_name": true
+      }
+    ]
+  },
+  "20_1033_0__RC__6.stp": {
+    "file": "20_1033_0__RC__6.stp",
+    "size_mb": 0.99,
+    "entity_type_counts": {
+      "CARTESIAN_POINT": 3275,
+      "ORIENTED_EDGE": 3264,
+      "DIRECTION": 3254,
+      "EDGE_CURVE": 1632,
+      "LINE": 1120,
+      "VECTOR": 1120,
+      "VERTEX_POINT": 1088,
+      "AXIS2_PLACEMENT_3D": 1067,
+      "EDGE_LOOP": 592,
+      "STYLED_ITEM": 556,
+      "PRESENTATION_STYLE_ASSIGNMENT": 556,
+      "SURFACE_STYLE_USAGE": 556,
+      "SURFACE_SIDE_STYLE": 556,
+      "SURFACE_STYLE_FILL_AREA": 556,
+      "FILL_AREA_STYLE": 556,
+      "FILL_AREA_STYLE_COLOUR": 556,
+      "COLOUR_RGB": 556,
+      "ADVANCED_FACE": 552,
+      "FACE_OUTER_BOUND": 552,
+      "CIRCLE": 512,
+      "PLANE": 296,
+      "CYLINDRICAL_SURFACE": 256,
+      "FACE_BOUND": 40,
+      "MANIFOLD_SOLID_BREP": 4,
+      "CLOSED_SHELL": 4,
+      "PRODUCT_DEFINITION_CONTEXT": 3,
+      "APPLICATION_PROTOCOL_DEFINITION": 3,
+      "PRODUCT_CATEGORY_RELATIONSHIP": 3,
+      "SHAPE_DEFINITION_REPRESENTATION": 3,
+      "APPLICATION_CONTEXT": 3,
+      "PRODUCT_CATEGORY": 3,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 3,
+      "PRODUCT_DEFINITION_SHAPE": 3,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 3,
+      "PRODUCT": 3,
+      "PRODUCT_DEFINITION": 3,
+      "PRODUCT_CONTEXT": 3,
+      "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 3,
+      "DIMENSIONAL_EXPONENTS": 2,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 1,
+      "LENGTH_MEASURE_WITH_UNIT": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 4,
+    "solids": [
+      {
+        "id": "874",
+        "name": "2026_06_27_20_37_41_0487",
+        "shell_ref": "#2156"
+      },
+      {
+        "id": "1152",
+        "name": "2026_06_27_20_37_41_0503",
+        "shell_ref": "#2582"
+      },
+      {
+        "id": "1706",
+        "name": "2026_06_27_20_37_41_0519",
+        "shell_ref": "#3432"
+      },
+      {
+        "id": "1708",
+        "name": "2026_06_27_20_37_41_0519",
+        "shell_ref": "#3434"
+      }
+    ],
+    "placement_count": 1067,
+    "step_filename_original": "cctmp_238956ED-4D74-4CFB-BBCA-617723D11F62_2026_06_27_20_37_41_0520_57916..stp",
+    "step_description": "STEP AP214",
+    "organization": "MiniTec Maschinenbau GmbH & Co.KG",
+    "solid_details": [
+      {
+        "entity_id": "874",
+        "name": "2026_06_27_20_37_41_0487",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "1152",
+        "name": "2026_06_27_20_37_41_0503",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "1706",
+        "name": "2026_06_27_20_37_41_0519",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "1708",
+        "name": "2026_06_27_20_37_41_0519",
+        "is_anonymized": true,
+        "is_real_name": false
+      }
+    ]
+  },
+  "22_1067_2_13.stp": {
+    "file": "22_1067_2_13.stp",
+    "size_mb": 1.6,
+    "entity_type_counts": {
+      "CARTESIAN_POINT": 5212,
+      "DIRECTION": 5208,
+      "ORIENTED_EDGE": 5176,
+      "EDGE_CURVE": 2588,
+      "LINE": 1768,
+      "VECTOR": 1768,
+      "VERTEX_POINT": 1724,
+      "AXIS2_PLACEMENT_3D": 1720,
+      "EDGE_LOOP": 960,
+      "STYLED_ITEM": 900,
+      "PRESENTATION_STYLE_ASSIGNMENT": 900,
+      "SURFACE_STYLE_USAGE": 900,
+      "SURFACE_SIDE_STYLE": 900,
+      "SURFACE_STYLE_FILL_AREA": 900,
+      "FILL_AREA_STYLE": 900,
+      "FILL_AREA_STYLE_COLOUR": 900,
+      "COLOUR_RGB": 900,
+      "ADVANCED_FACE": 890,
+      "FACE_OUTER_BOUND": 890,
+      "CIRCLE": 820,
+      "PLANE": 478,
+      "CYLINDRICAL_SURFACE": 408,
+      "FACE_BOUND": 70,
+      "PRODUCT_DEFINITION_CONTEXT": 10,
+      "APPLICATION_PROTOCOL_DEFINITION": 10,
+      "PRODUCT_CATEGORY_RELATIONSHIP": 10,
+      "SHAPE_DEFINITION_REPRESENTATION": 10,
+      "APPLICATION_CONTEXT": 10,
+      "PRODUCT_CATEGORY": 10,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 10,
+      "PRODUCT_DEFINITION_SHAPE": 10,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 10,
+      "MANIFOLD_SOLID_BREP": 10,
+      "PRODUCT": 10,
+      "PRODUCT_DEFINITION": 10,
+      "CLOSED_SHELL": 10,
+      "PRODUCT_CONTEXT": 10,
+      "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 10,
+      "CONICAL_SURFACE": 4,
+      "DIMENSIONAL_EXPONENTS": 2,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 1,
+      "LENGTH_MEASURE_WITH_UNIT": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 10,
+    "solids": [
+      {
+        "id": "1281",
+        "name": "2026_06_27_20_41_15_0141",
+        "shell_ref": "#3272"
+      },
+      {
+        "id": "1559",
+        "name": "2026_06_27_20_41_15_0157",
+        "shell_ref": "#3698"
+      },
+      {
+        "id": "1837",
+        "name": "2026_06_27_20_41_15_0173",
+        "shell_ref": "#4124"
+      },
+      {
+        "id": "2115",
+        "name": "2026_06_27_20_41_15_0188",
+        "shell_ref": "#4550"
+      },
+      {
+        "id": "2393",
+        "name": "2026_06_27_20_41_15_0204",
+        "shell_ref": "#4976"
+      },
+      {
+        "id": "2671",
+        "name": "2026_06_27_20_41_15_0220",
+        "shell_ref": "#5402"
+      },
+      {
+        "id": "2703",
+        "name": "2026_06_27_20_41_15_0236",
+        "shell_ref": "#5452"
+      },
+      {
+        "id": "2737",
+        "name": "2026_06_27_20_41_15_0252",
+        "shell_ref": "#5504"
+      },
+      {
+        "id": "2769",
+        "name": "2026_06_27_20_41_15_0268",
+        "shell_ref": "#5554"
+      },
+      {
+        "id": "2803",
+        "name": "2026_06_27_20_41_15_0284",
+        "shell_ref": "#5606"
+      }
+    ],
+    "placement_count": 1720,
+    "step_filename_original": "cctmp_4DA9BC41-4A3A-4E12-A7A5-254811D49ADE_2026_06_27_20_41_15_0284_5476..stp",
+    "step_description": "STEP AP214",
+    "organization": "MiniTec Maschinenbau GmbH & Co.KG",
+    "solid_details": [
+      {
+        "entity_id": "1281",
+        "name": "2026_06_27_20_41_15_0141",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "1559",
+        "name": "2026_06_27_20_41_15_0157",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "1837",
+        "name": "2026_06_27_20_41_15_0173",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2115",
+        "name": "2026_06_27_20_41_15_0188",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2393",
+        "name": "2026_06_27_20_41_15_0204",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2671",
+        "name": "2026_06_27_20_41_15_0220",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2703",
+        "name": "2026_06_27_20_41_15_0236",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2737",
+        "name": "2026_06_27_20_41_15_0252",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2769",
+        "name": "2026_06_27_20_41_15_0268",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2803",
+        "name": "2026_06_27_20_41_15_0284",
+        "is_anonymized": true,
+        "is_real_name": false
+      }
+    ]
+  },
+  "22_1067_2_14.stp": {
+    "file": "22_1067_2_14.stp",
+    "size_mb": 1.6,
+    "entity_type_counts": {
+      "CARTESIAN_POINT": 5212,
+      "DIRECTION": 5208,
+      "ORIENTED_EDGE": 5176,
+      "EDGE_CURVE": 2588,
+      "LINE": 1768,
+      "VECTOR": 1768,
+      "VERTEX_POINT": 1724,
+      "AXIS2_PLACEMENT_3D": 1720,
+      "EDGE_LOOP": 960,
+      "STYLED_ITEM": 900,
+      "PRESENTATION_STYLE_ASSIGNMENT": 900,
+      "SURFACE_STYLE_USAGE": 900,
+      "SURFACE_SIDE_STYLE": 900,
+      "SURFACE_STYLE_FILL_AREA": 900,
+      "FILL_AREA_STYLE": 900,
+      "FILL_AREA_STYLE_COLOUR": 900,
+      "COLOUR_RGB": 900,
+      "ADVANCED_FACE": 890,
+      "FACE_OUTER_BOUND": 890,
+      "CIRCLE": 820,
+      "PLANE": 478,
+      "CYLINDRICAL_SURFACE": 408,
+      "FACE_BOUND": 70,
+      "PRODUCT_DEFINITION_CONTEXT": 10,
+      "APPLICATION_PROTOCOL_DEFINITION": 10,
+      "PRODUCT_CATEGORY_RELATIONSHIP": 10,
+      "SHAPE_DEFINITION_REPRESENTATION": 10,
+      "APPLICATION_CONTEXT": 10,
+      "PRODUCT_CATEGORY": 10,
+      "PRODUCT_RELATED_PRODUCT_CATEGORY": 10,
+      "PRODUCT_DEFINITION_SHAPE": 10,
+      "ADVANCED_BREP_SHAPE_REPRESENTATION": 10,
+      "MANIFOLD_SOLID_BREP": 10,
+      "PRODUCT": 10,
+      "PRODUCT_DEFINITION": 10,
+      "CLOSED_SHELL": 10,
+      "PRODUCT_CONTEXT": 10,
+      "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 10,
+      "CONICAL_SURFACE": 4,
+      "DIMENSIONAL_EXPONENTS": 2,
+      "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+      "UNCERTAINTY_MEASURE_WITH_UNIT": 1,
+      "LENGTH_MEASURE_WITH_UNIT": 1
+    },
+    "anonymized": false,
+    "products": [],
+    "product_count": 0,
+    "real_product_count": 0,
+    "bom": [],
+    "has_bom": false,
+    "transformations": 0,
+    "solid_count": 10,
+    "solids": [
+      {
+        "id": "1281",
+        "name": "2026_06_27_20_41_59_0223",
+        "shell_ref": "#3272"
+      },
+      {
+        "id": "1559",
+        "name": "2026_06_27_20_41_59_0234",
+        "shell_ref": "#3698"
+      },
+      {
+        "id": "1837",
+        "name": "2026_06_27_20_41_59_0239",
+        "shell_ref": "#4124"
+      },
+      {
+        "id": "2115",
+        "name": "2026_06_27_20_41_59_0243",
+        "shell_ref": "#4550"
+      },
+      {
+        "id": "2393",
+        "name": "2026_06_27_20_41_59_0255",
+        "shell_ref": "#4976"
+      },
+      {
+        "id": "2671",
+        "name": "2026_06_27_20_41_59_0271",
+        "shell_ref": "#5402"
+      },
+      {
+        "id": "2703",
+        "name": "2026_06_27_20_41_59_0286",
+        "shell_ref": "#5452"
+      },
+      {
+        "id": "2737",
+        "name": "2026_06_27_20_41_59_0303",
+        "shell_ref": "#5504"
+      },
+      {
+        "id": "2769",
+        "name": "2026_06_27_20_41_59_0318",
+        "shell_ref": "#5554"
+      },
+      {
+        "id": "2803",
+        "name": "2026_06_27_20_41_59_0335",
+        "shell_ref": "#5606"
+      }
+    ],
+    "placement_count": 1720,
+    "step_filename_original": "cctmp_973352B4-E668-446F-8E5D-38171263148F_2026_06_27_20_41_59_0335_27732..stp",
+    "step_description": "STEP AP214",
+    "organization": "MiniTec Maschinenbau GmbH & Co.KG",
+    "solid_details": [
+      {
+        "entity_id": "1281",
+        "name": "2026_06_27_20_41_59_0223",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "1559",
+        "name": "2026_06_27_20_41_59_0234",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "1837",
+        "name": "2026_06_27_20_41_59_0239",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2115",
+        "name": "2026_06_27_20_41_59_0243",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2393",
+        "name": "2026_06_27_20_41_59_0255",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2671",
+        "name": "2026_06_27_20_41_59_0271",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2703",
+        "name": "2026_06_27_20_41_59_0286",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2737",
+        "name": "2026_06_27_20_41_59_0303",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2769",
+        "name": "2026_06_27_20_41_59_0318",
+        "is_anonymized": true,
+        "is_real_name": false
+      },
+      {
+        "entity_id": "2803",
+        "name": "2026_06_27_20_41_59_0335",
+        "is_anonymized": true,
+        "is_real_name": false
+      }
+    ]
+  }
+}
