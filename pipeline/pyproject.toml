@@ -1,0 +1,8 @@
+[project]
+name = "bk-pipeline"
+version = "0.0.0"
+requires-python = ">=3.12"
+dependencies = ["trimesh>=4.5", "cascadio>=0.0.8", "numpy>=2.0"]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
